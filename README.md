@@ -404,6 +404,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://defang.io/favicon.png" height="14" /> [DefangLabs/defang](https://github.com/DefangLabs/defang) - CLI and MCP server for building and deploying Docker Compose-compatible projects to your own AWS, GCP, or DigitalOcean account.
 
 <br />
+- <img src="https://mozaika.design/favicon.ico" height="14" /> [Mozaika](https://mozaika.design)<sup><sup>⭐</sup></sup> - Section-level decoded design systems (color tokens, type scales, spacing) from 224 real products, queryable by AI coding agents over MCP.
 
 ## 📊 <a name="data-visualization"></a>Data Visualization
 
